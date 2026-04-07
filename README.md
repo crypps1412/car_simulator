@@ -1,5 +1,8 @@
 # Car simulator
 
+## Yêu cầu cài đặt
+- [Python 3.7+](https://www.python.org/downloads/)
+
 ## Chuyển đổi CKas csv thành CKas mcode
 - Chạy file `convert_csv_to_mcode.py` lần đầu để tạo ra 2 folder `private/base_csv` và `private/base_mcode`
 ```sh
